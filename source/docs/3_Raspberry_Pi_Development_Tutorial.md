@@ -8,7 +8,7 @@
 
 This section uses DuPont wires to connect the 5V, GND, DIN (GPIO24), CLK (GPIO22) and other pins on the LED digital tube as an example. The connection method is shown in the figure below:
 
-<img class="common_img" src="../_static/media/chapter_1/section_3/media/image4.png" style="width:500px" />
+<img class="common_img" src="../_static/media/chapter_1/section_3/media/image4.png" style="width:700px" />
 
 > [!NOTE]
 >
